@@ -1,0 +1,9 @@
+name: astrbot_plugin_meme_library
+display_name: 大肥鱼本地表情库
+desc: 被动收藏群表情，5 GB 满库暂停；管理员精选后可按语气配图。
+version: v0.1.0
+author: David Xu
+astrbot_version: ">=4.29.3"
+support_platforms:
+  - aiocqhttp
+repo: https://github.com/DavidXu1209/astrbot_plugin_meme_library

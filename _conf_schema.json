@@ -1,0 +1,32 @@
+{
+  "enabled": {
+    "description": "启用本地表情库",
+    "type": "bool",
+    "default": false,
+    "hint": "首次接入 QQ 并完成收集测试后开启。仅本地存储，不调用图片识别模型。"
+  },
+  "collect_enabled": {
+    "description": "收藏所有群中的表情图片",
+    "type": "bool",
+    "default": true,
+    "hint": "只处理 QQ 上报为自定义、热门或商城表情的图片。不会唤醒聊天模型；普通照片、私聊图片和历史记录不收集。"
+  },
+  "reply_enabled": {
+    "description": "回复时使用精选表情",
+    "type": "bool",
+    "default": false,
+    "hint": "先在管理员私聊中预览和精选。按标签选图，仅支持非流式回复；每条最多一张，有冷却。"
+  },
+  "max_bytes": {
+    "description": "表情文件总容量上限（字节）",
+    "type": "int",
+    "default": 5000000000,
+    "hint": "5 GB = 5,000,000,000 字节。满库跳过新文件，保留已有图片；索引和 NapCat 自身缓存另计。"
+  },
+  "max_file_bytes": {
+    "description": "单张下载上限（字节）",
+    "type": "int",
+    "default": 20971520,
+    "hint": "默认 20 MiB，超过上限跳过，避免单张超大文件占满内存或磁盘。"
+  }
+}
